@@ -1,0 +1,8 @@
+.DS_Store
+build/
+.gradle/
+local.properties
+*.keystore
+*.jks
+*.apk
+inventario_mibox.txt
