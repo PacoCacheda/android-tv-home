@@ -1,0 +1,25 @@
+{
+  "dock_apps": [
+    "com.amazon.amazonvideo.livingroom",
+    "com.disney.disneyplus",
+    "com.skyshowtime.skyshowtime.google",
+    "com.apple.atve.androidtv.appletv",
+    "com.google.android.youtube.tv",
+    "com.dazn",
+    "com.antena3.atresplayer.tv",
+    "org.xbmc.kodi",
+    "com.justwatch.justwatch",
+    "com.android.vending"
+  ],
+  "columns": 5,
+  "background_color": "#090C14",
+  "wallpaper": true,
+  "cinematic_home": true,
+  "dock_glass": true,
+  "icon_only_buttons": true,
+  "app_glow": true,
+  "glow_style": "horizon",
+  "focus_overshoot": false,
+  "advanced_effects": false,
+  "wallpaper_true_color": false
+}

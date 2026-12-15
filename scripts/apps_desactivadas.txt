@@ -1,0 +1,14 @@
+# Apps de fabrica que se desactivan (no se desinstalan). restaurar.sh las recupera.
+# Estadisticas y datos de audiencia
+com.miui.tv.analytics
+tv.alphonso.alphonso_eula
+# Contenido promocional de Xiaomi
+com.mitv.tvhome.atv
+com.mitv.tvhome.michannel
+com.xm.webcontent
+# Informes de errores, impresion, Google Play Peliculas y Mi Link
+com.google.android.feedback
+com.google.android.tv.bugreportsender
+com.android.printspooler
+com.google.android.videos
+com.mitv.milinkservice
